@@ -1,0 +1,18 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+coverage.txt
+*.coverprofile
+
+go.work
+
+# IDE shit
+.vscode/
+.DS_Store
+
+inputs/*.txt
+!inputs/.gitkeep
