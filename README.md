@@ -23,4 +23,4 @@ go run ./day02
 go test ./day01 -v
 go test ./day02 -v
 # etc.
-```
+```# advent-of-code-2025
